@@ -1,0 +1,5 @@
+{
+  "name": "数学魔法台 (Math Magic Console)",
+  "description": "A dynamic visualization platform for middle school math. Features real-time geometric deformation, fluorescent lines, and elegant LaTeX formulas.",
+  "requestFramePermissions": []
+}
